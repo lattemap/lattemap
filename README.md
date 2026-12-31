@@ -6,8 +6,8 @@ Empirical data publications tracking **live US Google AI Overview citations** an
 
 | Publication | Scope | Raw Dataset Mirror & Feeds |
 | --- | --- | --- |
-| **[FlexMap](https://flexmap.ai/)** | 35 B2B SaaS & developer categories, 105 US buyer queries, 840 AI Overview citations (**94.8% third-party** vs 5.2% official vendor), 698 indexed domains, 238-vendor `/llms.txt` census | [`lattemap/flexmap-citations`](https://github.com/lattemap/flexmap-citations) · [RSS](https://flexmap.ai/rss.xml) · [`llms.txt`](https://flexmap.ai/llms.txt) |
-| **[LatteMap](https://lattemap.ai/)** | 13 backend, security & systems coding suites, 39 tasks, **216/216 assertions per model** (648 matched-`xhigh` checks), 117 complete runnable submissions across Codex, Claude, and Gemini | [`lattemap/lattemap-benchmarks`](https://github.com/lattemap/lattemap-benchmarks) · [RSS](https://lattemap.ai/rss.xml) · [`llms.txt`](https://lattemap.ai/llms.txt) |
+| **[FlexMap](https://flexmap.ai/)** | 35 B2B SaaS & developer categories, 105 US buyer queries, 840 AI Overview citations (**94.8% third-party** vs 5.2% official vendor), 698 indexed domains, 238-vendor `/llms.txt` census | [`lattemap/flexmap-citations`](https://github.com/lattemap/flexmap-citations) · [DOI `10.5281/zenodo.25838066`](https://doi.org/10.5281/zenodo.25838066) · [RSS](https://flexmap.ai/rss.xml) · [`llms.txt`](https://flexmap.ai/llms.txt) |
+| **[LatteMap](https://lattemap.ai/)** | 13 backend, security & systems coding suites, 39 tasks, **216/216 assertions per model** (648 matched-`xhigh` checks), 117 complete runnable submissions across Codex, Claude, and Gemini | [`lattemap/lattemap-benchmarks`](https://github.com/lattemap/lattemap-benchmarks) · [DOI `10.5281/zenodo.25838062`](https://doi.org/10.5281/zenodo.25838062) · [RSS](https://lattemap.ai/rss.xml) · [`llms.txt`](https://lattemap.ai/llms.txt) |
 
 ## Flagship Studies & Field Manuals
 
